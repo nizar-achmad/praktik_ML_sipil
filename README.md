@@ -31,7 +31,9 @@ Kode sumber dan data untuk *Diktat Praktikum Machine Learning Dasar untuk Rekaya
 | 3 | Kejadian jarang: hujan dan longsor | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nizar-achmad/praktik_ML_sipil/blob/main/notebook/Lanjut03_Kejadian_Jarang_Longsor.ipynb) |
 | 4 | Prakiraan debit dan peringatan dini | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nizar-achmad/praktik_ML_sipil/blob/main/notebook/Lanjut04_Prakiraan_Debit.ipynb) |
 | 5 | Koreksi bias hujan satelit | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nizar-achmad/praktik_ML_sipil/blob/main/notebook/Lanjut05_Koreksi_Bias_Hujan.ipynb) |
+| 6 | Jaringan saraf dan LSTM | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nizar-achmad/praktik_ML_sipil/blob/main/notebook/Lanjut06_Jaringan_Saraf_LSTM.ipynb) |
 | 7 | Pilihan: jaringan saraf berbasis fisika (PINN) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nizar-achmad/praktik_ML_sipil/blob/main/notebook/Lanjut07_PINN.ipynb) |
+| 8 | Pilihan: pengenalan retak beton dari citra | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nizar-achmad/praktik_ML_sipil/blob/main/notebook/Lanjut08_Retak_Beton.ipynb) |
 
 ## Cara memakai
 
@@ -55,5 +57,6 @@ Format laporan tersedia pada `Templat_Laporan_Praktikum.docx`.
 | `longsor_hujan_tiruan.csv` | **Data tiruan (synthetic)** hasil program komputer untuk latihan. Bukan catatan kejadian yang sebenarnya dan tidak boleh dikutip sebagai fakta |
 | `awlr_tiruan.csv`, `waduk_tiruan.csv` | **Data tiruan (synthetic)** hasil simulasi hujan-aliran untuk latihan. Bukan hasil pengukuran |
 | `gpm_pos_tiruan.csv` | Hujan GPM-IMERG V07 asli (Huffman dkk., 2023, https://doi.org/10.5067/GPM/IMERG/3B-HH/07) dipasangkan dengan kolom `pos_tiruan`, yaitu hujan pos **tiruan**. Tidak untuk perencanaan |
+| `retak_beton_64.npz` | 2.000 dari 40.000 citra Özgenel, Ç. F. (2019), Concrete Crack Images for Classification, https://doi.org/10.17632/5y9wdsg2zt.2, lisensi CC BY 4.0. **Diubah**: dipilih acak, dikecilkan menjadi 64 x 64 piksel, dan dijadikan abu-abu |
 
 Data UCI, FHWA, NASA, dan USGS diunduh pada 29 Desember 2026.
