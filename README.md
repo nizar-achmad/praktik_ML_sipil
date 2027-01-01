@@ -22,6 +22,15 @@ Kode sumber dan data untuk *Diktat Praktikum Machine Learning Dasar untuk Rekaya
 | 9 | Pengelompokan data gempa | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nizar-achmad/praktik_ML_sipil/blob/main/notebook/Bab09_Pengelompokan.ipynb) |
 | 10 | Penafsiran model dan batas penggunaannya | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nizar-achmad/praktik_ML_sipil/blob/main/notebook/Bab10_Penafsiran_Model.ipynb) |
 
+## Notebook Diktat Lanjut (S2, dalam penyusunan)
+
+| Bab | Topik | Buka |
+|:--:|---|---|
+| 1 | Gradient boosting dan penafsiran SHAP | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nizar-achmad/praktik_ML_sipil/blob/main/notebook/Lanjut01_XGBoost_dan_SHAP.ipynb) |
+| 2 | Ketidakpastian dan kalibrasi peluang | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nizar-achmad/praktik_ML_sipil/blob/main/notebook/Lanjut02_Ketidakpastian_dan_Kalibrasi.ipynb) |
+| 3 | Kejadian jarang: hujan dan longsor | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nizar-achmad/praktik_ML_sipil/blob/main/notebook/Lanjut03_Kejadian_Jarang_Longsor.ipynb) |
+| 7 | Pilihan: jaringan saraf berbasis fisika (PINN) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nizar-achmad/praktik_ML_sipil/blob/main/notebook/Lanjut07_PINN.ipynb) |
+
 ## Cara memakai
 
 1. Klik tombol **Open in Colab** pada bab yang dikerjakan.
@@ -40,5 +49,7 @@ Format laporan tersedia pada `Templat_Laporan_Praktikum.docx`.
 | `nasa_hujan_yogyakarta.csv` | NASA POWER, 7,8 LS dan 110,4 BT, 2015-2024. Estimasi satelit dan model, bukan pos hujan |
 | `usgs_debit_potomac.csv` | USGS Water Data, stasiun 01646500, 2015-2024, dalam ft3/s |
 | `usgs_gempa_indonesia.csv` | USGS Earthquake Catalog, M >= 5, 2015-2024 |
+| `uji_pompa_korendijk.csv` | Uji pemompaan Oude Korendijk (Kruseman dan de Ridder, 1970), disalin dari repositori TTim (https://github.com/mbakker7/ttim), lisensi MIT |
+| `longsor_hujan_tiruan.csv` | **Data tiruan (synthetic)** hasil program komputer untuk latihan. Bukan catatan kejadian yang sebenarnya dan tidak boleh dikutip sebagai fakta |
 
-Seluruh data diunduh pada 29 Desember 2026.
+Data UCI, FHWA, NASA, dan USGS diunduh pada 29 Desember 2026.
