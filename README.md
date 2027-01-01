@@ -29,6 +29,8 @@ Kode sumber dan data untuk *Diktat Praktikum Machine Learning Dasar untuk Rekaya
 | 1 | Gradient boosting dan penafsiran SHAP | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nizar-achmad/praktik_ML_sipil/blob/main/notebook/Lanjut01_XGBoost_dan_SHAP.ipynb) |
 | 2 | Ketidakpastian dan kalibrasi peluang | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nizar-achmad/praktik_ML_sipil/blob/main/notebook/Lanjut02_Ketidakpastian_dan_Kalibrasi.ipynb) |
 | 3 | Kejadian jarang: hujan dan longsor | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nizar-achmad/praktik_ML_sipil/blob/main/notebook/Lanjut03_Kejadian_Jarang_Longsor.ipynb) |
+| 4 | Prakiraan debit dan peringatan dini | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nizar-achmad/praktik_ML_sipil/blob/main/notebook/Lanjut04_Prakiraan_Debit.ipynb) |
+| 5 | Koreksi bias hujan satelit | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nizar-achmad/praktik_ML_sipil/blob/main/notebook/Lanjut05_Koreksi_Bias_Hujan.ipynb) |
 | 7 | Pilihan: jaringan saraf berbasis fisika (PINN) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nizar-achmad/praktik_ML_sipil/blob/main/notebook/Lanjut07_PINN.ipynb) |
 
 ## Cara memakai
@@ -51,5 +53,7 @@ Format laporan tersedia pada `Templat_Laporan_Praktikum.docx`.
 | `usgs_gempa_indonesia.csv` | USGS Earthquake Catalog, M >= 5, 2015-2024 |
 | `uji_pompa_korendijk.csv` | Uji pemompaan Oude Korendijk (Kruseman dan de Ridder, 1970), disalin dari repositori TTim (https://github.com/mbakker7/ttim), lisensi MIT |
 | `longsor_hujan_tiruan.csv` | **Data tiruan (synthetic)** hasil program komputer untuk latihan. Bukan catatan kejadian yang sebenarnya dan tidak boleh dikutip sebagai fakta |
+| `awlr_tiruan.csv`, `waduk_tiruan.csv` | **Data tiruan (synthetic)** hasil simulasi hujan-aliran untuk latihan. Bukan hasil pengukuran |
+| `gpm_pos_tiruan.csv` | Hujan GPM-IMERG V07 asli (Huffman dkk., 2023, https://doi.org/10.5067/GPM/IMERG/3B-HH/07) dipasangkan dengan kolom `pos_tiruan`, yaitu hujan pos **tiruan**. Tidak untuk perencanaan |
 
 Data UCI, FHWA, NASA, dan USGS diunduh pada 29 Desember 2026.
