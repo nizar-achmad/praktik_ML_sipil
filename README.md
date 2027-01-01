@@ -11,12 +11,23 @@ Kode sumber dan data untuk *Diktat Praktikum Machine Learning Dasar untuk Rekaya
 | 3 | Grafik dan eksplorasi data | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nizar-achmad/praktik_ML_sipil/blob/main/notebook/Bab03_Grafik_dan_Eksplorasi.ipynb) |
 | 4 | Data runtun waktu | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nizar-achmad/praktik_ML_sipil/blob/main/notebook/Bab04_Runtun_Waktu.ipynb) |
 
+## Notebook Bagian II
+
+| Bab | Topik | Buka |
+|:--:|---|---|
+| 5 | Regresi pertama | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nizar-achmad/praktik_ML_sipil/blob/main/notebook/Bab05_Regresi_Pertama.ipynb) |
+| 6 | Pohon keputusan, overfitting, dan validasi silang | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nizar-achmad/praktik_ML_sipil/blob/main/notebook/Bab06_Pohon_dan_Validasi.ipynb) |
+| 7 | Klasifikasi dan metrik evaluasi | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nizar-achmad/praktik_ML_sipil/blob/main/notebook/Bab07_Klasifikasi.ipynb) |
+| 8 | Random Forest, pipeline, dan penyetelan | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nizar-achmad/praktik_ML_sipil/blob/main/notebook/Bab08_Random_Forest_dan_Pipeline.ipynb) |
+| 9 | Pengelompokan data gempa | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nizar-achmad/praktik_ML_sipil/blob/main/notebook/Bab09_Pengelompokan.ipynb) |
+| 10 | Penafsiran model dan batas penggunaannya | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nizar-achmad/praktik_ML_sipil/blob/main/notebook/Bab10_Penafsiran_Model.ipynb) |
+
 ## Cara memakai
 
 1. Klik tombol **Open in Colab** pada bab yang dikerjakan.
 2. Pilih *File > Save a copy in Drive* agar hasil kerja tersimpan.
-3. Jalankan sel persiapan. Data diunduh otomatis dari folder `data`.
-4. Jalankan sel berikutnya secara berurutan dengan Shift + Enter.
+3. Jalankan sel persiapan. Data diunduh otomatis dari repositori GitHub.
+4. Jalankan sel berikutnya secara berurutan dengan Shift + Enter. Bila muncul `NameError`, pilih *Runtime > Run all*.
 
 Format laporan tersedia pada `Templat_Laporan_Praktikum.docx`.
 
@@ -28,6 +39,6 @@ Format laporan tersedia pada `Templat_Laporan_Praktikum.docx`.
 | `nbi_RI_2025.csv` | FHWA National Bridge Inventory 2025, Rhode Island |
 | `nasa_hujan_yogyakarta.csv` | NASA POWER, 7,8 LS dan 110,4 BT, 2015-2024. Estimasi satelit dan model, bukan pos hujan |
 | `usgs_debit_potomac.csv` | USGS Water Data, stasiun 01646500, 2015-2024, dalam ft3/s |
-| `usgs_gempa_indonesia.csv` | USGS Earthquake Catalog, M >= 5, 2015-2024 (untuk Bab 9) |
+| `usgs_gempa_indonesia.csv` | USGS Earthquake Catalog, M >= 5, 2015-2024 |
 
 Seluruh data diunduh pada 29 Desember 2026.
