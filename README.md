@@ -32,7 +32,7 @@ Kode sumber dan data untuk *Diktat Praktikum Machine Learning Dasar untuk Rekaya
 | 4 | Prakiraan debit dan peringatan dini | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nizar-achmad/praktik_ML_sipil/blob/main/notebook/Lanjut04_Prakiraan_Debit.ipynb) |
 | 5 | Koreksi bias hujan satelit | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nizar-achmad/praktik_ML_sipil/blob/main/notebook/Lanjut05_Koreksi_Bias_Hujan.ipynb) |
 | 6 | Jaringan saraf dan LSTM | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nizar-achmad/praktik_ML_sipil/blob/main/notebook/Lanjut06_Jaringan_Saraf_LSTM.ipynb) |
-| 7 | Pilihan: jaringan saraf berbasis fisika (PINN) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nizar-achmad/praktik_ML_sipil/blob/main/notebook/Lanjut07_PINN.ipynb) |
+| 7 | Jaringan saraf berbasis fisika (PINN) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nizar-achmad/praktik_ML_sipil/blob/main/notebook/Lanjut07_PINN.ipynb) |
 | 8 | Pilihan: pengenalan retak beton dari citra | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nizar-achmad/praktik_ML_sipil/blob/main/notebook/Lanjut08_Retak_Beton.ipynb) |
 
 ## Cara memakai
