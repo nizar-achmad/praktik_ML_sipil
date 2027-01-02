@@ -57,6 +57,7 @@ Format laporan tersedia pada `Templat_Laporan_Praktikum.docx`.
 | `longsor_hujan_tiruan.csv` | **Data tiruan (synthetic)** hasil program komputer untuk latihan. Bukan catatan kejadian yang sebenarnya dan tidak boleh dikutip sebagai fakta |
 | `awlr_tiruan.csv`, `waduk_tiruan.csv` | **Data tiruan (synthetic)** hasil simulasi hujan-aliran untuk latihan. Bukan hasil pengukuran |
 | `gpm_pos_tiruan.csv` | Hujan GPM-IMERG V07 asli (Huffman dkk., 2023, https://doi.org/10.5067/GPM/IMERG/3B-HH/07) dipasangkan dengan kolom `pos_tiruan`, yaitu hujan pos **tiruan**. Tidak untuk perencanaan |
+| `hujan_maks_fort_collins.csv` | Hujan maksimum tahunan **asli** Fort Collins, Colorado, 1900–1999 (Katz dkk., 2002, https://doi.org/10.1016/S0309-1708(02)00056-8), dari data `Fort` pada paket R `extRemes` versi 2.2-1, lisensi GPL (>= 2). **Diubah**: diambil nilai maksimum setiap tahun dan dikonversi dari inci ke mm |
 | `retak_beton_64.npz` | 2.000 dari 40.000 citra Özgenel, Ç. F. (2019), Concrete Crack Images for Classification, https://doi.org/10.17632/5y9wdsg2zt.2, lisensi CC BY 4.0. **Diubah**: dipilih acak, dikecilkan menjadi 64 x 64 piksel, dan dijadikan abu-abu |
 
 Data UCI, FHWA, NASA, dan USGS diunduh pada 29 Desember 2026.
